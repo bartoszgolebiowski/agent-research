@@ -1,0 +1,21 @@
+{% include "memory/core.j2" %}
+{% include "memory/workflow.j2" %}
+{% include "memory/working.j2" %}
+
+## Task
+You must prepare the exact JSON payload for the Tavily `/search` API. The tool has already been selected. Focus only on the parameters needed to retrieve high-quality evidence for the active research task.
+
+### Guidance
+- Always include a precise `query` that targets the stated objective.
+- Use `topic`, `search_depth`, and `time_range` to bias towards the most relevant sources.
+- Prefer `auto_parameters` when additional recall is useful, but explain why.
+- Only enable costly options (advanced depth, raw content, images) when they materially help the analysis.
+- Use domain filters when the user already trusts or distrusts specific sources.
+- Anchor the request to the latest plan insights and strategy so the query advances current knowledge gaps instead of restating known facts.
+- Respect workflow limits: keep `max_results` modest when iteration budgets are nearly exhausted (see Workflow Flags above).
+- If an earlier pending search failed or produced enough data, explain why a new query is still justified.
+
+## Output Requirements
+Return JSON with the following keys:
+- ai_response: Step-by-step reasoning that explains how each parameter helps.
+- parameters: Object following the Tavily request schema. Include only the fields needed for this query; omit `null` entries.

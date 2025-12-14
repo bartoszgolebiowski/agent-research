@@ -1,0 +1,43 @@
+stateDiagram-v2
+    [*] --> IDLE
+    
+    IDLE --> CHECK_DEPTH: Receive Topic
+    
+    state "Depth Check" as CHECK_DEPTH
+    CHECK_DEPTH --> SUMMARIZING: Depth >= Max Depth
+    CHECK_DEPTH --> PLANNING: Depth < Max Depth
+    
+    state "Planning Phase" as PLANNING {
+        [*] --> GENERATE_DEEP_PLAN
+    }
+    
+    PLANNING --> EXECUTING_SEARCH: Plan Ready
+    
+    state "Execution Phase" as EXECUTING_SEARCH {
+        [*] --> CALL_SEARCH_API
+        CALL_SEARCH_API --> COLLECT_DATA
+    }
+    
+    EXECUTING_SEARCH --> ANALYZING_RESULTS
+    
+    state "Analysis Phase" as ANALYZING_RESULTS {
+        [*] --> EVALUATE_FINDINGS
+        EVALUATE_FINDINGS --> IS_SUFFICIENT
+    }
+    
+    state "Decision Point" as IS_SUFFICIENT
+    IS_SUFFICIENT --> SUMMARIZING: Sufficient
+    IS_SUFFICIENT --> EXPANDING: Insufficient
+    
+    state "Tree Expansion" as EXPANDING {
+        [*] --> GENERATE_SUBTOPICS
+        GENERATE_SUBTOPICS --> SPAWN_CHILD_AGENTS
+        SPAWN_CHILD_AGENTS --> AGGREGATE_CHILD_DATA
+    }
+    
+    EXPANDING --> SUMMARIZING: Aggregation Complete
+    
+    state "Reporting" as SUMMARIZING {
+        [*] --> SYNTHESIZE_REPORT
+        SYNTHESIZE_REPORT --> [*]
+    }

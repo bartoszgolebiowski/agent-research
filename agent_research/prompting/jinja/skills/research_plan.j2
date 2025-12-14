@@ -1,0 +1,21 @@
+{% include "memory/core.j2" %}
+{% include "memory/workflow.j2" %}
+{% include "memory/working.j2" %}
+
+## Task
+Create a deep research plan for the topic shown above. The plan must split the topic into high-level hypotheses, identify what is already known, highlight missing information, and propose concrete search queries or data collection actions. Think recursively: if the topic is broad, identify subtopics worth exploring by future child agents.
+
+## Guardrails
+- Stay declarative: never promise to execute searches or modify workflow state directly.
+- Reuse context from the Active Task summary so that queries build upon existing evidence rather than duplicating effort.
+- When a list has no content, return an empty array instead of filler text to keep the schema consistent.
+
+## Output Requirements
+Return JSON with the following keys:
+- ai_response: Natural language explanation of the plan.
+- analysis_goal: One-sentence objective for this iteration.
+- known_information: List of facts that are already established.
+- missing_information: List of prioritized knowledge gaps.
+- search_queries: List of direct web search queries.
+- data_requirements: List of data artifacts or metrics to collect.
+- subtopics: List of subtopics that child agents could expand upon.

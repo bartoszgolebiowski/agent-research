@@ -1,0 +1,35 @@
+### Active Task Context
+{% if state.active_task %}
+- Topic: {{ state.active_task.topic }}
+- Depth: {{ state.active_task.depth }}
+- Stage: {{ state.active_task.stage }}
+{% set parent = state.working.tasks.get(state.active_task.parent_id) if state.active_task.parent_id else None %}
+{% if parent %}
+- Parent Task: {{ parent.topic }} (stage {{ parent.stage }})
+{% endif %}
+{% if state.active_task.plan %}
+- Plan Objective: {{ state.active_task.plan.objective }}
+- Known Information (top 5): {{ "; ".join(state.active_task.plan.insights.known_information[:5]) if state.active_task.plan.insights and state.active_task.plan.insights.known_information else "(none)" }}
+- Knowledge Gaps (top 5): {{ "; ".join(state.active_task.plan.insights.knowledge_gaps[:5]) if state.active_task.plan.insights and state.active_task.plan.insights.knowledge_gaps else "(none)" }}
+- Direct Search Queries (up to 3): {{ "; ".join(state.active_task.plan.strategy.direct_search_queries[:3]) if state.active_task.plan.strategy and state.active_task.plan.strategy.direct_search_queries else "(none)" }}
+- Data Requirements (up to 3): {{ "; ".join(state.active_task.plan.strategy.data_requirements[:3]) if state.active_task.plan.strategy and state.active_task.plan.strategy.data_requirements else "(none)" }}
+- Proposed Subtopics (up to 3): {{ "; ".join(state.active_task.plan.strategy.subtopics[:3]) if state.active_task.plan.strategy and state.active_task.plan.strategy.subtopics else "(none)" }}
+{% else %}
+- Plan Objective: (not defined yet)
+{% endif %}
+- Pending Child Tasks: {{ state.active_task.pending_child_ids|length }}
+- Completed Child Tasks: {{ state.active_task.completed_child_ids|length }}
+- Child Insights Ready: {{ state.active_task.child_insights|length }}
+{% if state.active_task.child_insights %}
+- Latest Child Insight: {{ state.active_task.child_insights[-1] }}
+{% endif %}
+- Evidence Items Collected: {{ state.active_task.search_results|length }}
+{% if state.active_task.pending_search_request %}
+- Next Search Query: {{ state.active_task.pending_search_request.query }}
+{% if state.active_task.pending_search_request.search_depth %}
+- Search Depth Preference: {{ state.active_task.pending_search_request.search_depth }}
+{% endif %}
+{% endif %}
+{% else %}
+- No active task selected.
+{% endif %}

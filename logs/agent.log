@@ -1,0 +1,415 @@
+[debug] Creating LLM decision: skill=plan_research, task=576cd028-cc7e-4680-8be4-6b7d6d1cbc99, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=576cd028-cc7e-4680-8be4-6b7d6d1cbc99, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=576cd028-cc7e-4680-8be4-6b7d6d1cbc99, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=576cd028-cc7e-4680-8be4-6b7d6d1cbc99, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=576cd028-cc7e-4680-8be4-6b7d6d1cbc99, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=d5457910-2621-45af-8b51-e5f5aa6d5b0c, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=d5457910-2621-45af-8b51-e5f5aa6d5b0c, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=d5457910-2621-45af-8b51-e5f5aa6d5b0c, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=d5457910-2621-45af-8b51-e5f5aa6d5b0c, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=d5457910-2621-45af-8b51-e5f5aa6d5b0c, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=3de5f8b2-35e5-4a65-8372-16fac6012349, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=3de5f8b2-35e5-4a65-8372-16fac6012349, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=3de5f8b2-35e5-4a65-8372-16fac6012349, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=3de5f8b2-35e5-4a65-8372-16fac6012349, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=3de5f8b2-35e5-4a65-8372-16fac6012349, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=a1b792b9-ac91-42c9-97ee-fbe00835ba53, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=a1b792b9-ac91-42c9-97ee-fbe00835ba53, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=a1b792b9-ac91-42c9-97ee-fbe00835ba53, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=a1b792b9-ac91-42c9-97ee-fbe00835ba53, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=a1b792b9-ac91-42c9-97ee-fbe00835ba53, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=f1f7cb5d-3f9c-4959-ae57-bcbb6654fdf1, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=f1f7cb5d-3f9c-4959-ae57-bcbb6654fdf1, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=f1f7cb5d-3f9c-4959-ae57-bcbb6654fdf1, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=f1f7cb5d-3f9c-4959-ae57-bcbb6654fdf1, reason=Evaluate whether findings satisfy the goal
+Reached step limit before completion. Consider increasing max_steps.
+[warning] Reached step limit before completion. Consider increasing max_steps.
+[debug] Creating LLM decision: skill=plan_research, task=fc5045f3-9ccc-4f2c-9c8a-7f93cbb22982, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=fc5045f3-9ccc-4f2c-9c8a-7f93cbb22982, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=fc5045f3-9ccc-4f2c-9c8a-7f93cbb22982, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=fc5045f3-9ccc-4f2c-9c8a-7f93cbb22982, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=fc5045f3-9ccc-4f2c-9c8a-7f93cbb22982, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=9fc5eb34-cea3-41c3-a6c4-e16812abe6d1, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=9fc5eb34-cea3-41c3-a6c4-e16812abe6d1, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=9fc5eb34-cea3-41c3-a6c4-e16812abe6d1, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=9fc5eb34-cea3-41c3-a6c4-e16812abe6d1, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=9fc5eb34-cea3-41c3-a6c4-e16812abe6d1, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=ecab4698-0c53-4a0f-ae7e-1769dc1b3705, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=ecab4698-0c53-4a0f-ae7e-1769dc1b3705, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=ecab4698-0c53-4a0f-ae7e-1769dc1b3705, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=ecab4698-0c53-4a0f-ae7e-1769dc1b3705, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=ecab4698-0c53-4a0f-ae7e-1769dc1b3705, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=56a728b9-fd2e-44a5-8cd6-8823a15ac388, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=56a728b9-fd2e-44a5-8cd6-8823a15ac388, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=56a728b9-fd2e-44a5-8cd6-8823a15ac388, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=56a728b9-fd2e-44a5-8cd6-8823a15ac388, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=56a728b9-fd2e-44a5-8cd6-8823a15ac388, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=57577e65-d868-453b-a380-22085b75742d, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=57577e65-d868-453b-a380-22085b75742d, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=57577e65-d868-453b-a380-22085b75742d, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=57577e65-d868-453b-a380-22085b75742d, reason=Evaluate whether findings satisfy the goal
+Reached step limit before completion. Consider increasing max_steps.
+[warning] Reached step limit before completion. Consider increasing max_steps.
+[debug] Creating LLM decision: skill=plan_research, task=eee49b2a-fa41-459c-b189-1bdde473571e, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=eee49b2a-fa41-459c-b189-1bdde473571e, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=eee49b2a-fa41-459c-b189-1bdde473571e, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=eee49b2a-fa41-459c-b189-1bdde473571e, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=eee49b2a-fa41-459c-b189-1bdde473571e, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=10f50fac-dd75-47b0-abd7-64f29ec6ab67, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=10f50fac-dd75-47b0-abd7-64f29ec6ab67, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=10f50fac-dd75-47b0-abd7-64f29ec6ab67, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=10f50fac-dd75-47b0-abd7-64f29ec6ab67, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=10f50fac-dd75-47b0-abd7-64f29ec6ab67, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=45a46f72-27db-45db-abe2-3742e690fe56, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=45a46f72-27db-45db-abe2-3742e690fe56, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=45a46f72-27db-45db-abe2-3742e690fe56, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=45a46f72-27db-45db-abe2-3742e690fe56, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=45a46f72-27db-45db-abe2-3742e690fe56, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=93e3d1a8-c783-44ab-bda7-f6aaa3edc9e4, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=93e3d1a8-c783-44ab-bda7-f6aaa3edc9e4, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=93e3d1a8-c783-44ab-bda7-f6aaa3edc9e4, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=93e3d1a8-c783-44ab-bda7-f6aaa3edc9e4, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=93e3d1a8-c783-44ab-bda7-f6aaa3edc9e4, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=2b42de8d-e49c-420f-8fe5-249b601edffa, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=2b42de8d-e49c-420f-8fe5-249b601edffa, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=2b42de8d-e49c-420f-8fe5-249b601edffa, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=2b42de8d-e49c-420f-8fe5-249b601edffa, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=2b42de8d-e49c-420f-8fe5-249b601edffa, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=924cbc51-9c96-4e11-9978-3142d5ba3193, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=924cbc51-9c96-4e11-9978-3142d5ba3193, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=924cbc51-9c96-4e11-9978-3142d5ba3193, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=924cbc51-9c96-4e11-9978-3142d5ba3193, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=924cbc51-9c96-4e11-9978-3142d5ba3193, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=synthesize_report, task=b8a8c82d-c02e-48bd-9ce9-281678a7bfef, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=4703f59b-e918-4212-97c3-bfeb1583b257, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=f147427b-7ee8-450e-a2d3-323b657dcbd2, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=81e02e71-4b82-4714-9db5-fffea57501ac, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=b3814d79-9407-4032-8f6c-1a8f7eb56324, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=10f50fac-dd75-47b0-abd7-64f29ec6ab67, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=259e7abf-6e0f-4cc5-8740-132d22d6608a, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=d13e2dc2-8903-4394-80e9-4723f14861f6, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=9a932bc2-6e65-415b-a60e-8ea6715349f9, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=1b27dbe3-b561-4614-8785-5de434385c0b, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=bd659cbb-132a-441e-b266-9d951b7575c2, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=7bbb5fab-74a2-47d0-a1b4-5670ef07c00b, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=4b1a5166-622d-403d-9fa2-40510ae9acf6, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=45a46f72-27db-45db-abe2-3742e690fe56, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=9fb0f87e-c6ff-444b-a35e-592869fa8b8d, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=c07c6f06-0511-42e8-aeee-54305eab6f62, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=047a5928-0559-4c45-9965-98880e07b9ef, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=fa72e566-c722-4483-ac11-2da18540f354, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=f2033439-5048-4876-a0f8-34441007e969, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=801a2861-e2f4-48d3-bb21-cdaaf5128e02, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=2220ed63-f641-4420-8d07-34d4455ebaad, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=deb35889-1ce3-4041-8243-155f416c0c7b, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=93e3d1a8-c783-44ab-bda7-f6aaa3edc9e4, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=2a35b62d-653f-47ce-9b62-8fbe2dd6b5b2, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=b013c71c-0245-407f-930d-58cf0048f109, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=e7e11f57-bd0e-4b79-bc04-d10087594a6e, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=4540d8c6-c12f-41c8-8cac-d8cb84fd0bfa, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=d94b614b-2934-4886-a71c-e33e0eb53ed5, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=24f079b3-e9b4-4e2b-adbf-4c92f4930a7c, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=56f245ad-a6fe-496e-9127-7d18d68f61b9, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=4b1e40cc-d346-4797-a260-5011da23057d, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=ea6535af-1bae-424b-a490-995b51c394dd, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=d448c488-ec74-4e45-ac57-1af66b87b757, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=2b42de8d-e49c-420f-8fe5-249b601edffa, reason=Synthesize findings and conclude
+Reached step limit before completion. Consider increasing max_steps.
+[warning] Reached step limit before completion. Consider increasing max_steps.
+[debug] Creating LLM decision: skill=plan_research, task=f686719b-3b9e-4aab-9e33-19bb70dc4d77, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=f686719b-3b9e-4aab-9e33-19bb70dc4d77, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=f686719b-3b9e-4aab-9e33-19bb70dc4d77, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=f686719b-3b9e-4aab-9e33-19bb70dc4d77, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=f686719b-3b9e-4aab-9e33-19bb70dc4d77, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=96374931-bbe1-4177-af6f-d53d0a8e45f9, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=96374931-bbe1-4177-af6f-d53d0a8e45f9, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=96374931-bbe1-4177-af6f-d53d0a8e45f9, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=96374931-bbe1-4177-af6f-d53d0a8e45f9, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=96374931-bbe1-4177-af6f-d53d0a8e45f9, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=5ebc16e6-51f0-46e0-9406-b1279f636581, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=5ebc16e6-51f0-46e0-9406-b1279f636581, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=5ebc16e6-51f0-46e0-9406-b1279f636581, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=5ebc16e6-51f0-46e0-9406-b1279f636581, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=5ebc16e6-51f0-46e0-9406-b1279f636581, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=6ef738f9-ef11-4a1d-b219-a8666843c16a, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=6ef738f9-ef11-4a1d-b219-a8666843c16a, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=6ef738f9-ef11-4a1d-b219-a8666843c16a, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=6ef738f9-ef11-4a1d-b219-a8666843c16a, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=6ef738f9-ef11-4a1d-b219-a8666843c16a, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=synthesize_report, task=35704e32-7eda-4c50-98a8-5a9f21aead2b, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=6d1c050f-3412-4e42-8e86-ce810707c4ac, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=deca1748-8785-446d-9b5f-954b9d955093, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=96374931-bbe1-4177-af6f-d53d0a8e45f9, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=b07f0c22-8b6a-4b43-a665-90a2362cec9b, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=ce47df46-68c7-4739-af24-c4393448f5a1, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=86f137ed-2a23-47a9-bac3-c21b32f0ff28, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=5ebc16e6-51f0-46e0-9406-b1279f636581, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=31c562b6-f0aa-465e-8197-b519d21f7aa0, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=69b4ea39-26e0-4ad9-a099-79acebb0a10b, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=45990179-48b5-4e22-b545-b176aa73fc3b, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=6ef738f9-ef11-4a1d-b219-a8666843c16a, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=f686719b-3b9e-4aab-9e33-19bb70dc4d77, reason=Synthesize findings and conclude
+[debug] Creating complete decision: reason=All research tasks finished
+[debug] Creating LLM decision: skill=plan_research, task=eb29af32-df64-4646-ba0f-fb20476b87ed, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=eb29af32-df64-4646-ba0f-fb20476b87ed, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=eb29af32-df64-4646-ba0f-fb20476b87ed, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=eb29af32-df64-4646-ba0f-fb20476b87ed, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=eb29af32-df64-4646-ba0f-fb20476b87ed, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=73a0d064-7e9a-4abb-9d81-7d893bb77bea, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=73a0d064-7e9a-4abb-9d81-7d893bb77bea, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=73a0d064-7e9a-4abb-9d81-7d893bb77bea, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=73a0d064-7e9a-4abb-9d81-7d893bb77bea, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=73a0d064-7e9a-4abb-9d81-7d893bb77bea, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=07a21895-7af2-40bf-a853-47e3d7da649c, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=07a21895-7af2-40bf-a853-47e3d7da649c, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=07a21895-7af2-40bf-a853-47e3d7da649c, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=07a21895-7af2-40bf-a853-47e3d7da649c, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=07a21895-7af2-40bf-a853-47e3d7da649c, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=b1952173-fe0c-440e-958f-f6d4fc1f1888, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=b1952173-fe0c-440e-958f-f6d4fc1f1888, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=b1952173-fe0c-440e-958f-f6d4fc1f1888, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=b1952173-fe0c-440e-958f-f6d4fc1f1888, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=b1952173-fe0c-440e-958f-f6d4fc1f1888, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=synthesize_report, task=752e390a-a102-4899-b8e4-70d2db71e641, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=81c90cb8-8243-4cdf-a1c5-1b2506f8100a, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=050da5f4-f99a-4a18-b6fa-0021872701d9, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=73a0d064-7e9a-4abb-9d81-7d893bb77bea, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=25e75636-5f2d-442d-857b-ec6e1fa210e6, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=8a828539-4fcd-4405-bce0-39199d2f2ff7, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=fa2835eb-da43-41d7-be33-fdf7a3cb9452, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=07a21895-7af2-40bf-a853-47e3d7da649c, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=be23d300-968e-4b80-8ffb-576d687e1d93, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=765665d1-4bb7-4e7a-882e-dc0d3a3129df, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=f0a880de-f3db-46aa-b587-6d75497c2b4e, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=b1952173-fe0c-440e-958f-f6d4fc1f1888, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=eb29af32-df64-4646-ba0f-fb20476b87ed, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=final_report, task=eb29af32-df64-4646-ba0f-fb20476b87ed, reason=All tasks complete; generate final deliverable
+[debug] Creating LLM decision: skill=plan_research, task=5aa017e8-f970-4999-b1f8-ade41fff426e, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=5aa017e8-f970-4999-b1f8-ade41fff426e, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=5aa017e8-f970-4999-b1f8-ade41fff426e, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=5aa017e8-f970-4999-b1f8-ade41fff426e, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=5aa017e8-f970-4999-b1f8-ade41fff426e, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=4bf3151b-ec1b-429b-a917-f288c016d3b8, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=4bf3151b-ec1b-429b-a917-f288c016d3b8, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=4bf3151b-ec1b-429b-a917-f288c016d3b8, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=4bf3151b-ec1b-429b-a917-f288c016d3b8, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=4bf3151b-ec1b-429b-a917-f288c016d3b8, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=0546419e-0833-4717-943a-a84c16781733, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=0546419e-0833-4717-943a-a84c16781733, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=0546419e-0833-4717-943a-a84c16781733, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=0546419e-0833-4717-943a-a84c16781733, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=0546419e-0833-4717-943a-a84c16781733, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=4996f471-6d3c-47a4-8595-a289a7833dec, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=4996f471-6d3c-47a4-8595-a289a7833dec, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=4996f471-6d3c-47a4-8595-a289a7833dec, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=4996f471-6d3c-47a4-8595-a289a7833dec, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=4996f471-6d3c-47a4-8595-a289a7833dec, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=synthesize_report, task=fe69fbc5-3636-4b01-bc54-b716e88d4942, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=1a6a0680-1332-45af-933f-367f7f9030d9, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=ec7da185-9a3f-430c-9bca-153f3bab68b7, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=4bf3151b-ec1b-429b-a917-f288c016d3b8, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=3e00ccd4-6bf0-4ec1-92a0-b9ede47e643c, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=5e74c2cb-2424-4123-9912-69c0bf468860, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=0b1ff24c-bd5e-4684-9b4c-20216c5c627f, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=0546419e-0833-4717-943a-a84c16781733, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=6a6e3787-4713-4948-8d5e-67e317e43018, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=a0e4dba5-77d3-48e0-912b-60898ebd5db0, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=b81a6dc7-2b9f-43ec-9d71-d20e6e8086b9, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=4996f471-6d3c-47a4-8595-a289a7833dec, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=5aa017e8-f970-4999-b1f8-ade41fff426e, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=final_report, task=5aa017e8-f970-4999-b1f8-ade41fff426e, reason=All tasks complete; generate final deliverable
+[debug] Creating LLM decision: skill=plan_research, task=55f53cad-516a-429c-b3a8-b34186f943a5, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=55f53cad-516a-429c-b3a8-b34186f943a5, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=55f53cad-516a-429c-b3a8-b34186f943a5, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=55f53cad-516a-429c-b3a8-b34186f943a5, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=55f53cad-516a-429c-b3a8-b34186f943a5, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=fc6cf2d3-2dfd-4c5f-bf0c-fafda9063293, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=fc6cf2d3-2dfd-4c5f-bf0c-fafda9063293, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=fc6cf2d3-2dfd-4c5f-bf0c-fafda9063293, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=fc6cf2d3-2dfd-4c5f-bf0c-fafda9063293, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=fc6cf2d3-2dfd-4c5f-bf0c-fafda9063293, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=c44c9193-ffd2-496c-b032-c9c204da3e73, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=c44c9193-ffd2-496c-b032-c9c204da3e73, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=c44c9193-ffd2-496c-b032-c9c204da3e73, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=c44c9193-ffd2-496c-b032-c9c204da3e73, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=c44c9193-ffd2-496c-b032-c9c204da3e73, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=cb6c8b04-6e8f-4ecc-ac3a-bcf20bfd9768, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=cb6c8b04-6e8f-4ecc-ac3a-bcf20bfd9768, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=cb6c8b04-6e8f-4ecc-ac3a-bcf20bfd9768, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=cb6c8b04-6e8f-4ecc-ac3a-bcf20bfd9768, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=cb6c8b04-6e8f-4ecc-ac3a-bcf20bfd9768, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=synthesize_report, task=7d59abeb-61b8-48bb-bb36-071df4951563, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=107f4915-4eb0-4fd5-9d06-d6c0cdb2e126, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=7e00d4a1-7dde-4938-b159-3e549a9dd8f0, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=fc6cf2d3-2dfd-4c5f-bf0c-fafda9063293, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=c0686a57-760c-41bb-bd91-a98a4ef33350, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=92ea4df3-ce67-4fa0-92ee-6028bffdb6c4, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=031c4f64-11a7-4ef0-8a9c-3aad49a6ad1b, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=c44c9193-ffd2-496c-b032-c9c204da3e73, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=d4868070-7c87-42a5-8a33-12ff6a6c8789, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=e5bd5ff0-b5a5-45e5-b4ac-2c8d3fce492c, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=17d2cc1b-f3f9-4024-b207-20563a96197d, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=cb6c8b04-6e8f-4ecc-ac3a-bcf20bfd9768, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=55f53cad-516a-429c-b3a8-b34186f943a5, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=final_report, task=55f53cad-516a-429c-b3a8-b34186f943a5, reason=All tasks complete; generate final deliverable
+[debug] Creating LLM decision: skill=plan_research, task=99648fb3-2b0a-498c-b114-fd3bf08ff9fa, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=99648fb3-2b0a-498c-b114-fd3bf08ff9fa, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=99648fb3-2b0a-498c-b114-fd3bf08ff9fa, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=99648fb3-2b0a-498c-b114-fd3bf08ff9fa, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=99648fb3-2b0a-498c-b114-fd3bf08ff9fa, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=014b3021-bee8-4cf4-8eec-d2c05de2b31e, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=014b3021-bee8-4cf4-8eec-d2c05de2b31e, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=014b3021-bee8-4cf4-8eec-d2c05de2b31e, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=014b3021-bee8-4cf4-8eec-d2c05de2b31e, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=014b3021-bee8-4cf4-8eec-d2c05de2b31e, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=26bf26eb-66b8-4920-8d66-4ed4c8064c44, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=26bf26eb-66b8-4920-8d66-4ed4c8064c44, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=26bf26eb-66b8-4920-8d66-4ed4c8064c44, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=26bf26eb-66b8-4920-8d66-4ed4c8064c44, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=26bf26eb-66b8-4920-8d66-4ed4c8064c44, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=94340e1d-afe8-4224-a348-def1fae79d2d, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=94340e1d-afe8-4224-a348-def1fae79d2d, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=94340e1d-afe8-4224-a348-def1fae79d2d, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=94340e1d-afe8-4224-a348-def1fae79d2d, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=94340e1d-afe8-4224-a348-def1fae79d2d, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=synthesize_report, task=2c97c386-04c8-46b8-be8e-75f0c980d6d9, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=addb1fca-68e0-4b26-8e8d-0c2253e80d06, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=5abb7690-049a-49e8-9287-c8871831d949, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=014b3021-bee8-4cf4-8eec-d2c05de2b31e, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=cb23f74d-9c9b-402d-9bc7-fdbae62fb403, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=c9bb4aad-bc09-4142-9d4c-4b0952d6b13d, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=8a55e017-22ee-4b58-8fce-b42df1c07522, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=26bf26eb-66b8-4920-8d66-4ed4c8064c44, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=558ca34b-bf5a-4b73-84a4-5128ed6a6722, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=0334a97e-9df8-48bc-9298-0e00103438ca, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=4a317838-8ad3-48a0-84c1-8c4d827fe5e5, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=94340e1d-afe8-4224-a348-def1fae79d2d, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=99648fb3-2b0a-498c-b114-fd3bf08ff9fa, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=final_report, task=99648fb3-2b0a-498c-b114-fd3bf08ff9fa, reason=All tasks complete; generate final deliverable
+[debug] Creating complete decision: reason=All research tasks finished
+[debug] Creating LLM decision: skill=plan_research, task=c3bc1e8c-e797-463b-8bc7-c6f753135b6e, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=c3bc1e8c-e797-463b-8bc7-c6f753135b6e, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=c3bc1e8c-e797-463b-8bc7-c6f753135b6e, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=c3bc1e8c-e797-463b-8bc7-c6f753135b6e, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=c3bc1e8c-e797-463b-8bc7-c6f753135b6e, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=8e64b6a8-ed56-4a55-8f0e-1a72389fada7, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=8e64b6a8-ed56-4a55-8f0e-1a72389fada7, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=8e64b6a8-ed56-4a55-8f0e-1a72389fada7, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=8e64b6a8-ed56-4a55-8f0e-1a72389fada7, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=8e64b6a8-ed56-4a55-8f0e-1a72389fada7, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=8d2e3765-cce4-4651-bc1f-1db600de4dc0, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=8d2e3765-cce4-4651-bc1f-1db600de4dc0, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=8d2e3765-cce4-4651-bc1f-1db600de4dc0, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=8d2e3765-cce4-4651-bc1f-1db600de4dc0, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=8d2e3765-cce4-4651-bc1f-1db600de4dc0, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=d353a599-5d24-4346-b2e5-8914c2acf3cf, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=d353a599-5d24-4346-b2e5-8914c2acf3cf, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=d353a599-5d24-4346-b2e5-8914c2acf3cf, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=d353a599-5d24-4346-b2e5-8914c2acf3cf, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=d353a599-5d24-4346-b2e5-8914c2acf3cf, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=synthesize_report, task=bc417101-438a-4ded-94a8-1532be52a758, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=b9fce16e-8a37-4d56-ab9a-91a8e5777f12, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=f24b3d1f-207c-456d-8adc-889a8e470038, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=8e64b6a8-ed56-4a55-8f0e-1a72389fada7, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=26fb4942-9209-4466-ba11-a16447009d62, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=29e822dd-6f1b-49e2-a346-461d52ea0d35, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=73680765-d58e-46a3-8556-675d06b27bca, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=8d2e3765-cce4-4651-bc1f-1db600de4dc0, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=1b97bbaf-308f-461f-9257-c99745998462, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=7a39ad94-b77b-4cd4-8f99-3393e609d926, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=62c3623d-ffcb-4dce-b7e3-6601fda77e32, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=d353a599-5d24-4346-b2e5-8914c2acf3cf, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=c3bc1e8c-e797-463b-8bc7-c6f753135b6e, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=final_report, task=c3bc1e8c-e797-463b-8bc7-c6f753135b6e, reason=All tasks complete; generate final deliverable
+[debug] Creating complete decision: reason=All research tasks finished
+[debug] Creating LLM decision: skill=plan_research, task=45e71155-66e8-4a22-a0a4-3c15d864d199, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=45e71155-66e8-4a22-a0a4-3c15d864d199, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=45e71155-66e8-4a22-a0a4-3c15d864d199, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=45e71155-66e8-4a22-a0a4-3c15d864d199, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=45e71155-66e8-4a22-a0a4-3c15d864d199, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=d8880290-858a-42be-83a7-5e14dfadc1e9, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=d8880290-858a-42be-83a7-5e14dfadc1e9, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=d8880290-858a-42be-83a7-5e14dfadc1e9, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=d8880290-858a-42be-83a7-5e14dfadc1e9, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=d8880290-858a-42be-83a7-5e14dfadc1e9, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=db73feb8-c021-4cff-9c18-505cef2aa94d, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=db73feb8-c021-4cff-9c18-505cef2aa94d, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=db73feb8-c021-4cff-9c18-505cef2aa94d, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=db73feb8-c021-4cff-9c18-505cef2aa94d, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=db73feb8-c021-4cff-9c18-505cef2aa94d, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=c74ad8f7-d557-460c-abcc-fe386574b41d, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=c74ad8f7-d557-460c-abcc-fe386574b41d, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=c74ad8f7-d557-460c-abcc-fe386574b41d, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=c74ad8f7-d557-460c-abcc-fe386574b41d, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=c74ad8f7-d557-460c-abcc-fe386574b41d, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=synthesize_report, task=9a335502-c696-4bca-982f-537a033ec20a, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=be6f3aba-0d38-4248-8d84-2e4e7909f988, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=e8fa002b-e996-4a88-a83c-34787d9f6614, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=d8880290-858a-42be-83a7-5e14dfadc1e9, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=7c5492c3-c43c-43be-a059-211c99d666ac, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=48faa364-0a91-4473-9296-4ffe3865d3d2, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=578d5231-ec41-42cd-b6f4-08e85d60e84b, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=db73feb8-c021-4cff-9c18-505cef2aa94d, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=de5d346c-3ba9-4c9d-846a-46d58e115aa1, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=1758de60-a6ab-4f42-bc7c-aae733744bff, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=0dc5cf0e-e2e1-42ad-b218-bfc3cb27430b, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=c74ad8f7-d557-460c-abcc-fe386574b41d, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=45e71155-66e8-4a22-a0a4-3c15d864d199, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=final_report, task=45e71155-66e8-4a22-a0a4-3c15d864d199, reason=All tasks complete; generate final deliverable
+[debug] Creating complete decision: reason=All research tasks finished
+[debug] Creating LLM decision: skill=plan_research, task=3016ae37-2f49-4ff5-aec4-ca229ea19ad2, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=3016ae37-2f49-4ff5-aec4-ca229ea19ad2, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=3016ae37-2f49-4ff5-aec4-ca229ea19ad2, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=3016ae37-2f49-4ff5-aec4-ca229ea19ad2, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=3016ae37-2f49-4ff5-aec4-ca229ea19ad2, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=f567bd33-c7cd-4283-a25c-ef80005da9dd, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=f567bd33-c7cd-4283-a25c-ef80005da9dd, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=f567bd33-c7cd-4283-a25c-ef80005da9dd, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=f567bd33-c7cd-4283-a25c-ef80005da9dd, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=f567bd33-c7cd-4283-a25c-ef80005da9dd, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=9c4df2d1-f97c-4787-86eb-6e6ab6456ef7, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=9c4df2d1-f97c-4787-86eb-6e6ab6456ef7, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=9c4df2d1-f97c-4787-86eb-6e6ab6456ef7, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=9c4df2d1-f97c-4787-86eb-6e6ab6456ef7, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=9c4df2d1-f97c-4787-86eb-6e6ab6456ef7, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=3a8b3bd4-3d3f-4f3d-b0f7-92326308d48d, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=3a8b3bd4-3d3f-4f3d-b0f7-92326308d48d, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=3a8b3bd4-3d3f-4f3d-b0f7-92326308d48d, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=3a8b3bd4-3d3f-4f3d-b0f7-92326308d48d, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=3a8b3bd4-3d3f-4f3d-b0f7-92326308d48d, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=synthesize_report, task=c7b629bd-050f-4a70-8812-7918670cc914, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=plan_research, task=14d1f364-cbba-4ac6-a07c-204eb474444f, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=14d1f364-cbba-4ac6-a07c-204eb474444f, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=14d1f364-cbba-4ac6-a07c-204eb474444f, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=14d1f364-cbba-4ac6-a07c-204eb474444f, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=14d1f364-cbba-4ac6-a07c-204eb474444f, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=ed9cad3f-412a-4e87-aec6-427f4bbc9ab5, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=ed9cad3f-412a-4e87-aec6-427f4bbc9ab5, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=ed9cad3f-412a-4e87-aec6-427f4bbc9ab5, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=ed9cad3f-412a-4e87-aec6-427f4bbc9ab5, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=ed9cad3f-412a-4e87-aec6-427f4bbc9ab5, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=f3951b4e-ee3c-4040-b1c9-004753446765, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=f3951b4e-ee3c-4040-b1c9-004753446765, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=f3951b4e-ee3c-4040-b1c9-004753446765, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=f3951b4e-ee3c-4040-b1c9-004753446765, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=f3951b4e-ee3c-4040-b1c9-004753446765, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=plan_research, task=17fd7754-0894-4611-8aa0-c177b28ba460, reason=Plan the research steps
+[debug] Creating LLM decision: skill=prepare_search, task=17fd7754-0894-4611-8aa0-c177b28ba460, reason=Decide Tavily search parameters
+[debug] Creating tool decision: tool=web_search, task=17fd7754-0894-4611-8aa0-c177b28ba460, reason=Run web searches defined in the plan
+[debug] Creating LLM decision: skill=analyze_findings, task=17fd7754-0894-4611-8aa0-c177b28ba460, reason=Evaluate whether findings satisfy the goal
+[debug] Creating LLM decision: skill=expand_subtopics, task=17fd7754-0894-4611-8aa0-c177b28ba460, reason=Generate subtopics for deeper exploration
+[debug] Creating LLM decision: skill=synthesize_report, task=c0a384c5-0441-43bc-af11-93eb1897ee59, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=6bb83928-a1a4-43e4-9d3d-9d8ba01b4e87, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=180ad1be-b764-4e4f-bbdd-2deeb96a460c, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=ed9cad3f-412a-4e87-aec6-427f4bbc9ab5, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=629c52ad-52eb-456b-ba5a-4f4f18e95732, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=8fe8d665-7f4b-4410-9469-831c819fc76a, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=1c9d29e5-328d-42fe-a488-13d38a83eb69, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=f3951b4e-ee3c-4040-b1c9-004753446765, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=031758e7-bed9-4f87-aee8-bbd7276786c9, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=e0a5a97c-744f-4952-97aa-39958aa72f1a, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=cb1a7671-9fba-48ef-928b-6d4c992143d7, reason=Depth limit reached; summarizing instead of recursing
+[debug] Creating LLM decision: skill=synthesize_report, task=17fd7754-0894-4611-8aa0-c177b28ba460, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=synthesize_report, task=14d1f364-cbba-4ac6-a07c-204eb474444f, reason=Synthesize findings and conclude
+[debug] Creating LLM decision: skill=final_report, task=14d1f364-cbba-4ac6-a07c-204eb474444f, reason=All tasks complete; generate final deliverable
+[debug] Creating complete decision: reason=All research tasks finished

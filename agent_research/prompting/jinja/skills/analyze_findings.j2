@@ -1,0 +1,20 @@
+{% include "memory/core.j2" %}
+{% include "memory/workflow.j2" %}
+{% include "memory/working.j2" %}
+
+## Task
+Review the collected evidence for the active task and evaluate whether the research objective has been satisfied. Identify synthesis-ready insights, unresolved gaps, and whether another recursive pass is required.
+
+## Guidance
+- Format the `summary` field as a list of `-` prefixed bullets so downstream renderers can display it directly.
+- When the workflow shows the depth or iteration limits are exhausted, set `needs_expansion` to false even if gaps remain; escalate via `missing_information` instead.
+- Reference specific evidence snippets or child insights so decisions are traceable.
+
+## Output Requirements
+Return JSON with the following keys:
+- ai_response: Narrative reasoning that cites the evidence.
+- summary: Bullet-style recap of key findings.
+- is_sufficient: true if the goal is met.
+- missing_information: List of blocking gaps still open.
+- needs_expansion: true if subtopics must be spawned.
+- recommended_subtopics: List of subtopics to delegate if expansion is true.

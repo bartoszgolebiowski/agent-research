@@ -1,0 +1,9 @@
+### Workflow Flags
+- Max Depth: {{ workflow.max_depth }}
+- Completed Tasks: {{ workflow.completed_task_ids|length }}
+- Pending Tasks: {{ workflow.pending_task_ids|length }}
+- Active Task ID: {{ working.active_task_id or "none" }}
+{% if state.active_task %}
+- Active Task Depth Usage: {{ state.active_task.depth }}/{{ workflow.max_depth }}
+- Active Task Iterations: data {{ state.active_task.data_collection_attempts }}/{{ workflow.max_data_collection_cycles }}, analysis {{ state.active_task.analysis_iterations }}/{{ workflow.max_analysis_cycles }}
+{% endif %}

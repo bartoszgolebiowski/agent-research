@@ -1,0 +1,16 @@
+{% include "memory/core.j2" %}
+{% include "memory/workflow.j2" %}
+{% include "memory/working.j2" %}
+
+## Task
+Generate a prioritized list of subtopics that deserve dedicated research agents. Each subtopic must be narrowly scoped and motivated by the identified gaps.
+
+## Guidance
+- Do not repeat topics already present in the working task list or currently pending child IDs.
+- Obey the workflow caps surfaced above (per-node and global child limits). If no slots remain, return an empty list and explain why in `ai_response`.
+- Tie every suggestion to a specific missing insight or data requirement from the plan or analysis outputs.
+
+## Output Requirements
+Return JSON with the following keys:
+- ai_response: Rationale for the chosen subtopics.
+- subtopics: List of subtopic strings, ordered by priority.
